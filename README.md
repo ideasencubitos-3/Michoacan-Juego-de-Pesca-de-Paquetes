@@ -8,7 +8,7 @@
 
 Mira el video que explica el juego:
 
-[Ver en YouTube]([PEGA-AQUÍ-LA-URL-DEL-VIDEO](https://www.youtube.com/watch?v=pzSj8mpBNZg))
+[Ver en YouTube](https://www.youtube.com/watch?v=pzSj8mpBNZg)
 ---
 
 ## ¿Qué es?
